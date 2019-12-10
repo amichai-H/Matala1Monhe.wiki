@@ -1,12 +1,14 @@
 ## Let's go over the methods
 ### Builders:
-1. ComplexFunction(String), you can add String in syntax like that
 
-    opertion(function,function) : 
+1. ComplexFunction(String), you can add String in syntax like that:
 
-    * opertion: mul, div, sub, plus, min, max, comp
+    Opertion(function,function)
 
-    * function: Complex function, polynom , monom
-2. ComplexFunction(function), a copy builder
+    * Opertion's options: Plus, Times, Divid, Max, Min, Comp
 
-3. ComplexFunction(String operation, function, function)
+    * function's options: Complex function, polynom , monom
+
+2. ComplexFunction(function), build a new ComplexFunction with a pointer to the given function.
+
+3. ComplexFunction(String operation, function, function), initilize a ComplexFunction with two functions and operation. 
