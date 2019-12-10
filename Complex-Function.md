@@ -58,4 +58,20 @@ method that returns the function representing the right side of the complex func
 3. Operation getOp()
 method that returns the ComplexFunction's operation.
 
+### Other methods
 
+1. double f(double x)
+this method calculates the value of f(x) - the result of placing x in the complex function. 
+
+2. function copy()
+method that does a deep-copying to the Complex function and returns a new one with it's properties. 
+
+3. function initFromString(String s)
+method that gets a string representing this complex function, and initilizing a new complex function.
+
+4. String toString()
+method that returns a String representing this complex function. 
+
+5. boolean equals(Object obj)
+method that checks if this complex function equals to a given object. 
+returns true if the answer is yes, false otherwise. 
