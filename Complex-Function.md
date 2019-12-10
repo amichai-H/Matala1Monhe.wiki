@@ -3,12 +3,13 @@
 
 1. ComplexFunction(String), you can add String in syntax like that:
 
-    Opertion(function,function)
+    Operation(function,function)
 
-    * Opertion's options: Plus, Times, Divid, Max, Min, Comp
+    * Operation's options: Plus, Times, Divid, Max, Min, Comp
 
-    * function's options: Complex function, polynom , monom
+    * function's options: Complex Function, Polynom , Monom
 
 2. ComplexFunction(function), build a new ComplexFunction with a pointer to the given function.
 
-3. ComplexFunction(String operation, function, function), initilize a ComplexFunction with two functions and operation. 
+3. ComplexFunction(String operation, function, function), initilize a ComplexFunction with two functions and operation. it's look like that: 
+operation(function,function)
