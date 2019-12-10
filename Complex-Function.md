@@ -24,3 +24,38 @@ orepation(complexFunction,function)
 
 The order of the objects in the parentheses determines how the operator is enabled.
 i.e. operation(object left,object right) means that we first took the left object and do the operator action on it, with the right object. 
+
+### Mathematical operations between this ComplexFunction and a given function
+
+* all the following method receive function
+
+1. plus
+adds the function to this ComplexFunction (this ComplexFunction + function).
+
+2. mul
+multiplies between the objects (this ComplexFunction * function).
+
+3. div
+divides the objects (this ComplexFunction / function).
+
+4. max
+Computes the maximum over this ComplexFunction and the given function.
+
+5. min
+Computes the minium over this ComplexFunction and the given function.
+
+6. comp
+method that wrap the ComplexFunction with this function: this.f(f1(x)).
+
+### get information about the ComplexFunction
+
+1. function left()
+method that returns the function representing the left side of the complex function - this side should always exists (should NOT be null).
+
+2. function right()
+method that returns the function representing the right side of the complex function - this side might not exists (aka equals null).
+
+3. Operation getOp()
+method that returns the ComplexFunction's operation.
+
+
