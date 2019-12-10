@@ -21,5 +21,6 @@ operation(function,complexFunction)
 orepation(complexFunction,function)
 
 *Note*
+
 The order of the objects in the parentheses determines how the operator is enabled.
 i.e. operation(object left,object right) means that we first took the left object and do the operator action on it, with the right object. 
