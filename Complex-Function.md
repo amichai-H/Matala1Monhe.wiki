@@ -46,6 +46,7 @@ Computes the minium over this ComplexFunction and the given function.
 
 6. comp
 method that wrap the ComplexFunction with this function: this.f(f1(x)).
+complex function of type y=g(f1(x), f2(x)), where both f1, f2 are functions (or complex functions), y and x are real numbers and g is an operation: plus, mul, div, max, min, comp (f1(f2(x))).
 
 ### get information about the ComplexFunction
 
