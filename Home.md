@@ -2,4 +2,5 @@
 # Amichai & Hila's project :)
 
 In this project we dealt with mathematical functions (include Polynom, Monom, etc). 
+
 We also enabled assembly of functions, saving them to a file and displaying them in a graphical window (GUI). 
