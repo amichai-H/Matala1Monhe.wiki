@@ -7,4 +7,4 @@ We also enabled assembly of functions, saving them to a file and displaying them
 
 ![gui](C:\Users\user\Pictures\gui)
 
-![](C:\Users\user\OneDrive\Pictures)
+![GUI](C:\Users\user\OneDrive\Pictures)
